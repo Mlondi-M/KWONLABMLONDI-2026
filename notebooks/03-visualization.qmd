@@ -28,9 +28,9 @@ ggplot(table_02, aes(x = ph, y = nugent_score, color = arm)) +
 
 **Plot 1 (above). Answer in plain words:**
 
-1. What is the mark?
-2. What mark property comes from what column?
-3. How many rows of data made each mark?
+1. What is the mark? Colored points.
+2. What mark property comes from what column? Blue marks are from the control arm, and orange marks are from the probiotic arm.
+3. How many rows of data made each mark? 10 marks for the control arm, and 10 marks for the probiotic arm.
 
 ```{r}
 #| echo: false
@@ -44,14 +44,14 @@ ggplot(table_02, aes(x = arm, y = ph, fill = arm)) +
 
 **Sketch.** Draw on paper or describe in words a plot that answers "does pH differ between treatment arms?" Name the mark, the mappings, and how many rows make each mark.
 
-*Your sketch / description:*
+*Your sketch / description:* yes, the boxplot above answers the question. The mark is a boxplot, the x-axis is treatment arm, the y-axis is pH, and there are 10 rows of data for each arm.
 
 ## Part 2 — Build the plot
 
 Each step adds one piece on top of the previous plot. Run after each.
 
 ```{r}
-# step 1: ggplot(table_02, aes(x = ph, y = nugent_score)) + geom_point()
+ggplot(table_02, aes(x = ph, y = nugent_score)) + geom_point()
 ```
 
 ```{r}

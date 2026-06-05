@@ -1,0 +1,96 @@
+---
+title: "Group B — Demographics & Table 1"
+subtitle: "Menstruation Study Demographic Summary"
+format: html
+editor: source
+execute:
+  warning: false
+  message: false
+---
+
+```{r setup}
+library(tidyverse)
+library(here)
+library(gtsummary)
+
+# Load the cleaned demographic dataset
+demo <- read_csv(
+  here("data/group_b_menstruation/demographic_cleaned.csv"),
+  col_types = cols(sex = col_character())
+)
+```
+
+## The data
+
+Our cleaned dataset has **one row per participant** (27 total) and these columns:
+
+```{r}
+glimpse(demo)
+```
+
+**What each column means:**
+
+| Column | What it is |
+|--------|-----------|
+| `pid` | Participant ID |
+| `age` | Age in years |
+| `birth_control` | Whether they use birth control (`birth_control` / `no_birth_control`) |
+| `pcos_status` | PCOS diagnosis (`pcos` / `no disease`) |
+| `period_product` | Menstrual product used (tampon, pad, menstrual cup) |
+| `sex` | All female |
+| `n_samples` | Number of samples provided (everyone: 4) |
+| `time_points` | Which time points they were sampled at |
+| `has_onset`, `has_end_bleeding`, `has_week_prior`, `has_week_post` | Flags for each time point |
+
+---
+
+## Table 1 — Demographics by birth control use
+
+This table compares participants who use birth control vs. those who don't:
+
+```{r}
+# Step 1: Basic summary table
+demo |>
+  select(age, pcos_status, period_product, birth_control) |>
+  tbl_summary(by = birth_control)
+```
+
+**What to notice:** The table shows the number (%) for categorical variables (PCOS, period product) and the mean (SD) for age, split by birth control use.
+
+```{r}
+# Step 2: Add p-values to see if groups differ
+demo |>
+  select(age, pcos_status, period_product, birth_control) |>
+  tbl_summary(by = birth_control) |>
+  add_p()
+```
+
+**What the p-values tell us:** A small p-value (< 0.05) means the two groups (birth control vs. no birth control) are *unlikely* to have the same distribution for that variable.
+
+```{r}
+# Step 3: Add an overall column and polish the appearance
+demo |>
+  select(age, pcos_status, period_product, birth_control) |>
+  tbl_summary(by = birth_control) |>
+  add_overall() |>
+  add_p() |>
+  bold_labels() |>
+  modify_header(label ~ "**Characteristic**")
+```
+
+---
+
+## Try it yourself
+
+Copy the code below into a new chunk and change `by = birth_control` to `by = pcos_status`. What question does this table answer?
+
+```{r}
+# Your turn: uncomment and run
+# demo |>
+#   select(age, pcos_status, period_product, birth_control) |>
+#   tbl_summary(by = pcos_status) |>
+#   add_overall() |>
+#   add_p() |>
+#   bold_labels() |>
+#   modify_header(label ~ "**Characteristic**")
+```

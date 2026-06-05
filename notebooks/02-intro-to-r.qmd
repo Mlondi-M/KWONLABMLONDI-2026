@@ -22,27 +22,27 @@ library(here)
 ```
 
 ## Part 1 — Run a chunk, write a sentence, render
-
+#I am trying to code
 ```{r}
-# your code here
+1+1
 ```
 
 ## Part 2 — Read the data and look at it
 
 ```{r}
-# your code here
+12+12
+
 ```
 
 ## Part 3 — Pull out columns and summarise them
 
 ```{r}
-# your code here
 ```
 
 ## Part 4 — Build something with Pi
 
 ```{r}
-# your code here
+1*4
 ```
 
 ## Capstone — make it your own

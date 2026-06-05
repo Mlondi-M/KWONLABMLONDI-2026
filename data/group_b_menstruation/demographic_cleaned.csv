@@ -1,0 +1,28 @@
+pid,age,birth_control,pcos_status,period_product,sex,n_samples,time_points,has_onset,has_end_bleeding,has_week_prior,has_week_post
+pid_01,34,birth_control,no disease,tampon,female,4,"end_bleeding, onset, week_post, week_prior",TRUE,TRUE,TRUE,TRUE
+pid_02,30,birth_control,pcos,menstrual_cup,female,4,"end_bleeding, onset, week_post, week_prior",TRUE,TRUE,TRUE,TRUE
+pid_03,29,no_birth_control,pcos,tampon,female,4,"end_bleeding, onset, week_post, week_prior",TRUE,TRUE,TRUE,TRUE
+pid_04,31,birth_control,pcos,pad,female,4,"end_bleeding, onset, week_post, week_prior",TRUE,TRUE,TRUE,TRUE
+pid_05,30,no_birth_control,pcos,tampon,female,4,"end_bleeding, onset, week_post, week_prior",TRUE,TRUE,TRUE,TRUE
+pid_06,41,no_birth_control,pcos,tampon,female,4,"end_bleeding, onset, week_post, week_prior",TRUE,TRUE,TRUE,TRUE
+pid_07,30,no_birth_control,pcos,tampon,female,4,"end_bleeding, onset, week_post, week_prior",TRUE,TRUE,TRUE,TRUE
+pid_08,30,no_birth_control,no disease,menstrual_cup,female,4,"end_bleeding, onset, week_post, week_prior",TRUE,TRUE,TRUE,TRUE
+pid_09,30,no_birth_control,no disease,tampon,female,4,"end_bleeding, onset, week_post, week_prior",TRUE,TRUE,TRUE,TRUE
+pid_10,27,birth_control,no disease,tampon,female,4,"end_bleeding, onset, week_post, week_prior",TRUE,TRUE,TRUE,TRUE
+pid_11,35,birth_control,pcos,tampon,female,4,"end_bleeding, onset, week_post, week_prior",TRUE,TRUE,TRUE,TRUE
+pid_12,30,birth_control,no disease,tampon,female,4,"end_bleeding, onset, week_post, week_prior",TRUE,TRUE,TRUE,TRUE
+pid_13,29,birth_control,no disease,tampon,female,4,"end_bleeding, onset, week_post, week_prior",TRUE,TRUE,TRUE,TRUE
+pid_14,30,birth_control,pcos,pad,female,4,"end_bleeding, onset, week_post, week_prior",TRUE,TRUE,TRUE,TRUE
+pid_15,26,birth_control,no disease,tampon,female,4,"end_bleeding, onset, week_post, week_prior",TRUE,TRUE,TRUE,TRUE
+pid_16,31,birth_control,pcos,pad,female,4,"end_bleeding, onset, week_post, week_prior",TRUE,TRUE,TRUE,TRUE
+pid_17,32,no_birth_control,pcos,menstrual_cup,female,4,"end_bleeding, onset, week_post, week_prior",TRUE,TRUE,TRUE,TRUE
+pid_18,31,no_birth_control,no disease,tampon,female,4,"end_bleeding, onset, week_post, week_prior",TRUE,TRUE,TRUE,TRUE
+pid_19,33,no_birth_control,no disease,tampon,female,4,"end_bleeding, onset, week_post, week_prior",TRUE,TRUE,TRUE,TRUE
+pid_20,32,birth_control,pcos,tampon,female,4,"end_bleeding, onset, week_post, week_prior",TRUE,TRUE,TRUE,TRUE
+pid_21,31,birth_control,no disease,tampon,female,4,"end_bleeding, onset, week_post, week_prior",TRUE,TRUE,TRUE,TRUE
+pid_22,32,no_birth_control,pcos,tampon,female,4,"end_bleeding, onset, week_post, week_prior",TRUE,TRUE,TRUE,TRUE
+pid_23,34,no_birth_control,pcos,tampon,female,4,"end_bleeding, onset, week_post, week_prior",TRUE,TRUE,TRUE,TRUE
+pid_24,34,birth_control,no disease,tampon,female,4,"end_bleeding, onset, week_post, week_prior",TRUE,TRUE,TRUE,TRUE
+pid_25,33,no_birth_control,pcos,pad,female,4,"end_bleeding, onset, week_post, week_prior",TRUE,TRUE,TRUE,TRUE
+pid_26,29,birth_control,no disease,tampon,female,4,"end_bleeding, onset, week_post, week_prior",TRUE,TRUE,TRUE,TRUE
+pid_27,33,birth_control,no disease,menstrual_cup,female,4,"end_bleeding, onset, week_post, week_prior",TRUE,TRUE,TRUE,TRUE
